@@ -1,0 +1,14 @@
+E:\Data Structure & Algorithms DSA\ProblemSolvingTechniques\PSTechniques.DivideAndConquer\bin\Debug\net9.0\PSTechniques.DivideAndConquer.exe
+E:\Data Structure & Algorithms DSA\ProblemSolvingTechniques\PSTechniques.DivideAndConquer\bin\Debug\net9.0\PSTechniques.DivideAndConquer.deps.json
+E:\Data Structure & Algorithms DSA\ProblemSolvingTechniques\PSTechniques.DivideAndConquer\bin\Debug\net9.0\PSTechniques.DivideAndConquer.runtimeconfig.json
+E:\Data Structure & Algorithms DSA\ProblemSolvingTechniques\PSTechniques.DivideAndConquer\bin\Debug\net9.0\PSTechniques.DivideAndConquer.dll
+E:\Data Structure & Algorithms DSA\ProblemSolvingTechniques\PSTechniques.DivideAndConquer\bin\Debug\net9.0\PSTechniques.DivideAndConquer.pdb
+E:\Data Structure & Algorithms DSA\ProblemSolvingTechniques\PSTechniques.DivideAndConquer\obj\Debug\net9.0\PSTechniques.DivideAndConquer.GeneratedMSBuildEditorConfig.editorconfig
+E:\Data Structure & Algorithms DSA\ProblemSolvingTechniques\PSTechniques.DivideAndConquer\obj\Debug\net9.0\PSTechniques.DivideAndConquer.AssemblyInfoInputs.cache
+E:\Data Structure & Algorithms DSA\ProblemSolvingTechniques\PSTechniques.DivideAndConquer\obj\Debug\net9.0\PSTechniques.DivideAndConquer.AssemblyInfo.cs
+E:\Data Structure & Algorithms DSA\ProblemSolvingTechniques\PSTechniques.DivideAndConquer\obj\Debug\net9.0\PSTechniques.DivideAndConquer.csproj.CoreCompileInputs.cache
+E:\Data Structure & Algorithms DSA\ProblemSolvingTechniques\PSTechniques.DivideAndConquer\obj\Debug\net9.0\PSTechniques.DivideAndConquer.dll
+E:\Data Structure & Algorithms DSA\ProblemSolvingTechniques\PSTechniques.DivideAndConquer\obj\Debug\net9.0\refint\PSTechniques.DivideAndConquer.dll
+E:\Data Structure & Algorithms DSA\ProblemSolvingTechniques\PSTechniques.DivideAndConquer\obj\Debug\net9.0\PSTechniques.DivideAndConquer.pdb
+E:\Data Structure & Algorithms DSA\ProblemSolvingTechniques\PSTechniques.DivideAndConquer\obj\Debug\net9.0\PSTechniques.DivideAndConquer.genruntimeconfig.cache
+E:\Data Structure & Algorithms DSA\ProblemSolvingTechniques\PSTechniques.DivideAndConquer\obj\Debug\net9.0\ref\PSTechniques.DivideAndConquer.dll

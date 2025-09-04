@@ -1,0 +1,14 @@
+E:\Data Structure & Algorithms DSA\ProblemSolvingTechniques\PSTechniques.Backtracking\bin\Debug\net9.0\PSTechniques.Backtracking.exe
+E:\Data Structure & Algorithms DSA\ProblemSolvingTechniques\PSTechniques.Backtracking\bin\Debug\net9.0\PSTechniques.Backtracking.deps.json
+E:\Data Structure & Algorithms DSA\ProblemSolvingTechniques\PSTechniques.Backtracking\bin\Debug\net9.0\PSTechniques.Backtracking.runtimeconfig.json
+E:\Data Structure & Algorithms DSA\ProblemSolvingTechniques\PSTechniques.Backtracking\bin\Debug\net9.0\PSTechniques.Backtracking.dll
+E:\Data Structure & Algorithms DSA\ProblemSolvingTechniques\PSTechniques.Backtracking\bin\Debug\net9.0\PSTechniques.Backtracking.pdb
+E:\Data Structure & Algorithms DSA\ProblemSolvingTechniques\PSTechniques.Backtracking\obj\Debug\net9.0\PSTechniques.Backtracking.GeneratedMSBuildEditorConfig.editorconfig
+E:\Data Structure & Algorithms DSA\ProblemSolvingTechniques\PSTechniques.Backtracking\obj\Debug\net9.0\PSTechniques.Backtracking.AssemblyInfoInputs.cache
+E:\Data Structure & Algorithms DSA\ProblemSolvingTechniques\PSTechniques.Backtracking\obj\Debug\net9.0\PSTechniques.Backtracking.AssemblyInfo.cs
+E:\Data Structure & Algorithms DSA\ProblemSolvingTechniques\PSTechniques.Backtracking\obj\Debug\net9.0\PSTechniques.Backtracking.csproj.CoreCompileInputs.cache
+E:\Data Structure & Algorithms DSA\ProblemSolvingTechniques\PSTechniques.Backtracking\obj\Debug\net9.0\PSTechniques.Backtracking.dll
+E:\Data Structure & Algorithms DSA\ProblemSolvingTechniques\PSTechniques.Backtracking\obj\Debug\net9.0\refint\PSTechniques.Backtracking.dll
+E:\Data Structure & Algorithms DSA\ProblemSolvingTechniques\PSTechniques.Backtracking\obj\Debug\net9.0\PSTechniques.Backtracking.pdb
+E:\Data Structure & Algorithms DSA\ProblemSolvingTechniques\PSTechniques.Backtracking\obj\Debug\net9.0\PSTechniques.Backtracking.genruntimeconfig.cache
+E:\Data Structure & Algorithms DSA\ProblemSolvingTechniques\PSTechniques.Backtracking\obj\Debug\net9.0\ref\PSTechniques.Backtracking.dll

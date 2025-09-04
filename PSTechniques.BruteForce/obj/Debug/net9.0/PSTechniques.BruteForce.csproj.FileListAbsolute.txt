@@ -1,0 +1,14 @@
+E:\Data Structure & Algorithms DSA\ProblemSolvingTechniques\PSTechniques.BruteForce\bin\Debug\net9.0\PSTechniques.BruteForce.exe
+E:\Data Structure & Algorithms DSA\ProblemSolvingTechniques\PSTechniques.BruteForce\bin\Debug\net9.0\PSTechniques.BruteForce.deps.json
+E:\Data Structure & Algorithms DSA\ProblemSolvingTechniques\PSTechniques.BruteForce\bin\Debug\net9.0\PSTechniques.BruteForce.runtimeconfig.json
+E:\Data Structure & Algorithms DSA\ProblemSolvingTechniques\PSTechniques.BruteForce\bin\Debug\net9.0\PSTechniques.BruteForce.dll
+E:\Data Structure & Algorithms DSA\ProblemSolvingTechniques\PSTechniques.BruteForce\bin\Debug\net9.0\PSTechniques.BruteForce.pdb
+E:\Data Structure & Algorithms DSA\ProblemSolvingTechniques\PSTechniques.BruteForce\obj\Debug\net9.0\PSTechniques.BruteForce.GeneratedMSBuildEditorConfig.editorconfig
+E:\Data Structure & Algorithms DSA\ProblemSolvingTechniques\PSTechniques.BruteForce\obj\Debug\net9.0\PSTechniques.BruteForce.AssemblyInfoInputs.cache
+E:\Data Structure & Algorithms DSA\ProblemSolvingTechniques\PSTechniques.BruteForce\obj\Debug\net9.0\PSTechniques.BruteForce.AssemblyInfo.cs
+E:\Data Structure & Algorithms DSA\ProblemSolvingTechniques\PSTechniques.BruteForce\obj\Debug\net9.0\PSTechniques.BruteForce.csproj.CoreCompileInputs.cache
+E:\Data Structure & Algorithms DSA\ProblemSolvingTechniques\PSTechniques.BruteForce\obj\Debug\net9.0\PSTechniques.BruteForce.dll
+E:\Data Structure & Algorithms DSA\ProblemSolvingTechniques\PSTechniques.BruteForce\obj\Debug\net9.0\refint\PSTechniques.BruteForce.dll
+E:\Data Structure & Algorithms DSA\ProblemSolvingTechniques\PSTechniques.BruteForce\obj\Debug\net9.0\PSTechniques.BruteForce.pdb
+E:\Data Structure & Algorithms DSA\ProblemSolvingTechniques\PSTechniques.BruteForce\obj\Debug\net9.0\PSTechniques.BruteForce.genruntimeconfig.cache
+E:\Data Structure & Algorithms DSA\ProblemSolvingTechniques\PSTechniques.BruteForce\obj\Debug\net9.0\ref\PSTechniques.BruteForce.dll
